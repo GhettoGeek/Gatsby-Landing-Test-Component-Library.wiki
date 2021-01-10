@@ -1,0 +1,1 @@
+[Prerequisite](https://github.com/GhettoGeek/Gatsby-Landing-Component-Library/wiki#prerequisites)
